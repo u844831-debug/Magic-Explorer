@@ -39,6 +39,7 @@ jobs:
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
         with:
+          packages: 'platform-tools'
           gradle-version: '8.9'
 
       - name: Build APK
